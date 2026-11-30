@@ -40,9 +40,9 @@ export default function Compass() {
   }, [game, navigate]);
 
   return (
-    <div className="h-screen w-screen bg-slate-200 text-black dark:bg-gray-900 dark:text-white">
+    <div className="h-dvh w-screen bg-slate-200 text-black dark:bg-gray-900 dark:text-white">
       {game == null ? (
-        <div className="flex h-screen w-screen flex-col items-center justify-center">
+        <div className="flex h-dvh w-screen flex-col items-center justify-center">
           <div className="h-24 w-24 fill-black dark:fill-white">
             <BlocksShuffleThree />
           </div>
@@ -50,7 +50,7 @@ export default function Compass() {
       ) : game.ok ? (
         <CompassWithGame locState={locState} game={game.value} />
       ) : (
-        <div className="flex h-screen w-screen flex-col items-center justify-center">
+        <div className="flex h-dvh w-screen flex-col items-center justify-center">
           <div className="font-mono">
             {t(
               "compass.gameIdDoesNotExist",
@@ -115,9 +115,9 @@ function CompassWithGame({
   };
 
   return useFourWayCompass !== "false" ? (
-    <div className="relative h-screen w-screen">
+    <div className="relative h-dvh w-screen">
       <div className="absolute bottom-0 left-1/2 -translate-x-1/2">
-        <div className="h-fit w-[min(70vh,70vw)]">
+        <div className="h-fit w-[min(70dvh,70vw)]">
           <ScoreDisplayInCompass
             ix={0}
             oldScores={oldScores}
@@ -129,7 +129,7 @@ function CompassWithGame({
         </div>
       </div>
       <div className="absolute top-1/2 right-0 -translate-y-1/2">
-        <div className="h-[min(70vh,70vw)] w-fit rotate-180">
+        <div className="h-[min(70dvh,70vw)] w-fit rotate-180">
           <ScoreDisplayInCompass
             vertical
             ix={1}
@@ -142,7 +142,7 @@ function CompassWithGame({
         </div>
       </div>
       <div className="absolute top-0 left-1/2 -translate-x-1/2">
-        <div className="h-fit w-[min(70vh,70vw)] rotate-180">
+        <div className="h-fit w-[min(70dvh,70vw)] rotate-180">
           <ScoreDisplayInCompass
             ix={2}
             oldScores={oldScores}
@@ -155,7 +155,7 @@ function CompassWithGame({
       </div>
       {settings.sanma == null && (
         <div className="absolute top-1/2 left-0 -translate-y-1/2">
-          <div className="h-[min(70vh,70vw)] w-fit">
+          <div className="h-[min(70dvh,70vw)] w-fit">
             <ScoreDisplayInCompass
               vertical
               ix={3}
@@ -204,8 +204,8 @@ function CompassWithGame({
         data-1c1
         className={clsx(
           "absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 rounded-xl bg-slate-300 shadow dark:bg-sky-900",
-          "portrait:h-[min(min(70vw,70vh),calc(100vh-16rem))] portrait:p-1.5 portrait:lg:h-[min(min(70vw,70vh),calc(100vh-24rem))] portrait:lg:px-2 portrait:lg:py-2",
-          "landscape:w-[min(min(70vw,70vh),calc(100vw-16rem))] landscape:p-1.5 landscape:lg:w-[min(min(70vw,70vh),calc(100vw-24rem))] landscape:lg:px-2 landscape:lg:py-2",
+          "portrait:h-[min(min(70vw,70dvh),calc(100dvh-16rem))] portrait:p-1.5 portrait:lg:h-[min(min(70vw,70dvh),calc(100dvh-24rem))] portrait:lg:px-2 portrait:lg:py-2",
+          "landscape:w-[min(min(70vw,70dvh),calc(100vw-16rem))] landscape:p-1.5 landscape:lg:w-[min(min(70vw,70dvh),calc(100vw-24rem))] landscape:lg:px-2 landscape:lg:py-2",
         )}
       >
         <div
@@ -302,11 +302,11 @@ function CompassWithGame({
     </div>
   ) : (
     <div className="flex flex-row justify-center">
-      <div className="h-screen w-full overflow-y-auto">
-        <div className="flex min-h-screen w-full flex-col items-center justify-center gap-y-2 p-2">
+      <div className="h-dvh w-full overflow-y-auto">
+        <div className="flex min-h-dvh w-full flex-col items-center justify-center gap-y-2 p-2">
           <div
             data-1c1
-            className="h-fit w-[min(70vh,70vw)] rounded-xl bg-slate-300 p-1.5 shadow lg:px-2 lg:py-2 dark:bg-sky-900"
+            className="h-fit w-[min(70dvh,70vw)] rounded-xl bg-slate-300 p-1.5 shadow lg:px-2 lg:py-2 dark:bg-sky-900"
           >
             <div className="flex w-full flex-row items-center justify-between gap-4">
               <div className="flex flex-col items-center justify-center">
@@ -352,7 +352,7 @@ function CompassWithGame({
               </div>
             </div>
           </div>
-          <div className="h-fit w-[min(70vh,70vw)]">
+          <div className="h-fit w-[min(70dvh,70vw)]">
             <ScoreDisplayInCompass
               ix={0}
               oldScores={oldScores}
@@ -363,7 +363,7 @@ function CompassWithGame({
               playerLabel="P1"
             />
           </div>
-          <div className="h-fit w-[min(70vh,70vw)]">
+          <div className="h-fit w-[min(70dvh,70vw)]">
             <ScoreDisplayInCompass
               ix={1}
               oldScores={oldScores}
@@ -374,7 +374,7 @@ function CompassWithGame({
               playerLabel="P2"
             />
           </div>
-          <div className="h-fit w-[min(70vh,70vw)]">
+          <div className="h-fit w-[min(70dvh,70vw)]">
             <ScoreDisplayInCompass
               ix={2}
               oldScores={oldScores}
@@ -386,7 +386,7 @@ function CompassWithGame({
             />
           </div>
           {settings.sanma == null && (
-            <div className="h-fit w-[min(70vh,70vw)]">
+            <div className="h-fit w-[min(70dvh,70vw)]">
               <ScoreDisplayInCompass
                 ix={3}
                 oldScores={oldScores}
