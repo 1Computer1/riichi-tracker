@@ -17,7 +17,8 @@ export default function PreferencesDialog({
   const { t, i18n } = useTranslation();
 
   const [theme, setTheme] = useLocalStorage("theme");
-  const [language, setLanguage] = useLocalStorage("language");
+  const [savedLanguage, setLanguage] = useLocalStorage("language");
+  const language = savedLanguage ?? i18n.resolvedLanguage;
   const [showTileName, setShowTileName] = useLocalStorage("showTileName");
   const [brightTiles, setBrightTiles] = useLocalStorage("brightTiles");
 
@@ -79,6 +80,15 @@ export default function PreferencesDialog({
               }}
             >
               English (Japanese)
+            </Button>
+            <Button
+              active={language === "zh-CN"}
+              onClick={() => {
+                setLanguage("zh-CN");
+                void i18n.changeLanguage("zh-CN");
+              }}
+            >
+              简体中文
             </Button>
             {/* <Button
               active={language === "ja"}
