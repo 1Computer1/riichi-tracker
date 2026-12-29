@@ -8,6 +8,13 @@ void i18n
   .use(LanguageDetector)
   .use(initReactI18next)
   .init({
+    supportedLngs: ["en", "weeb", "ja", "zh-CN"],
+    detection: {
+      convertDetectedLanguage: (lng: string) =>
+        lng === "zh" || lng === "zh-SG" || lng.startsWith("zh-Hans")
+          ? "zh-CN"
+          : lng,
+    },
     fallbackLng: "en",
     returnEmptyString: false,
     interpolation: {

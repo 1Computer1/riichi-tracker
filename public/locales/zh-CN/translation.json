@@ -1,0 +1,680 @@
+{
+  "calc": {
+    "addDoraIndicator": "添加宝牌指示牌",
+    "addUradoraIndicator": "添加里宝牌指示牌",
+    "doraIndicators": "宝牌<Sm>指示牌</Sm>",
+    "error": {
+      "gameDoesNotExist": "找不到对局 {{id}}。",
+      "settingsIdDoesNotExist": "找不到规则设置 {{id}}。"
+    },
+    "extraDora": "宝牌（{{extraDoraHan}}）",
+    "extraYaku": "役种（{{extraYakuHan}}）",
+    "extraYakuman": "役满（{{extraYakuman}}）",
+    "fromAll": "每家支付 <H>{{points}}</H> 点",
+    "fromBoth": "两家各付 <H>{{points}}</H> 点",
+    "fromLiable": "包牌者支付 <H>{{points}}</H> 点",
+    "fuReference": {
+      "$": "符数速查",
+      "fu": {
+        "base": "底符为 <H>20</H> 符。",
+        "closedRon": "门前清荣和 <H>+10</H> 符。",
+        "ifNonSimple": "老头牌或字牌的符数 <H>×2</H>。",
+        "ifOpen": "明刻或明杠的符数 <H>÷2</H>。",
+        "openPinfu": "副露后合计仅有 20 符时，另计 <H>+2</H> 符。",
+        "perKan": "每组杠子 <H>+16</H> 符，按下列情况调整。",
+        "perTriplet": "每组刻子 <H>+4</H> 符，按下列情况调整。",
+        "sevenPairs": "七对子固定为 <H>25</H> 符，不进位。",
+        "singleWait": "单骑、嵌张或边张听牌 <H>+2</H> 符。",
+        "tsumo": "自摸 <H>+2</H> 符，平和自摸除外。",
+        "tsumoNoRinshanFu": "自摸 <H>+2</H> 符，平和自摸和岭上开花除外。",
+        "yakuhaiPair": "役牌作雀头 <H>+2</H> 符，连风牌再加 <H>+2</H> 符。",
+        "yakuhaiPairNoDouble": "役牌作雀头 <H>+2</H> 符。"
+      },
+      "roundUp": "不足 10 符的部分按 10 符计。"
+    },
+    "kita": "拔北（{{nukidora}}）",
+    "notEnoughTiles": "牌数不足，无法组成完整手牌。",
+    "noYaku": "无役",
+    "pattern": {
+      "base": "底符 <H>{{fu}}</H> 符。",
+      "chiitoi": "七对子固定 <H>{{fu}}</H> 符。",
+      "closedRon": "门前清荣和 <H>+{{fu}}</H> 符。",
+      "openPinfu": "副露后仅有 20 符，补计 <H>+{{fu}}</H> 符。",
+      "pinfuTsumo": "平和自摸 <H>+{{fu}}</H> 符。",
+      "quad": {
+        "closed": "中张牌暗杠 <H>+{{fu}}</H> 符。",
+        "closedYaochuu": "幺九牌暗杠 <H>+{{fu}}</H> 符。",
+        "open": "中张牌明杠 <H>+{{fu}}</H> 符。",
+        "openYaochuu": "幺九牌明杠 <H>+{{fu}}</H> 符。"
+      },
+      "rinshanTsumo": "岭上开花 <H>+{{fu}}</H> 符。",
+      "triplet": {
+        "closed": "中张牌暗刻 <H>+{{fu}}</H> 符。",
+        "closedYaochuu": "幺九牌暗刻 <H>+{{fu}}</H> 符。",
+        "open": "中张牌明刻 <H>+{{fu}}</H> 符。",
+        "openYaochuu": "幺九牌明刻 <H>+{{fu}}</H> 符。"
+      },
+      "tsumo": "自摸 <H>+{{fu}}</H> 符。",
+      "wait": {
+        "kanchan": "嵌张 <H>+{{fu}}</H> 符。",
+        "penchan": "边张 <H>+{{fu}}</H> 符。",
+        "ryanmen": "两面 <H>+{{fu}}</H> 符。",
+        "shanpon": "双碰 <H>+{{fu}}</H> 符。",
+        "tanki": "单骑 <H>+{{fu}}</H> 符。"
+      },
+      "yakuhaiPair": {
+        "double": "连风牌作雀头 <H>+{{fu}}</H> 符。",
+        "single": "役牌作雀头 <H>+{{fu}}</H> 符。"
+      }
+    },
+    "points": "点",
+    "pointsCalculator": "番符算点",
+    "pointsToTake": "应收点数",
+    "round": "场风",
+    "scoreCalculator": "手牌算点",
+    "seat": "自风",
+    "selectFu": "选择符数",
+    "selectHan": "选择番数",
+    "tilesNotValid": "这些牌无法组成合法的和牌牌型。",
+    "transferCalculatedScore": "按计算结果结算",
+    "transferPoints": "转移点数",
+    "uradoraIndicators": "里宝牌<Sm>指示牌</Sm>"
+  },
+  "common": {
+    "baiman": "倍满",
+    "chii": "吃",
+    "clear": "清空",
+    "close": "关闭",
+    "closedKan": "暗杠",
+    "continue": "继续",
+    "dark": "深色",
+    "east": "东",
+    "fu": "符",
+    "fuvalue": "<H>{{fu}}</H> 符",
+    "green": "发",
+    "han": "番",
+    "haneman": "跳满",
+    "hanfuvalue": "<H>{{han}}</H> 番 <H>{{fu}}</H> 符",
+    "hanvalue": "<H>{{han}}</H> 番",
+    "kan": "杠",
+    "kazoeyakuman": "累计役满",
+    "light": "浅色",
+    "mangan": "满贯",
+    "north": "北",
+    "pon": "碰",
+    "red": "中",
+    "ron": "荣和",
+    "sanbaiman": "三倍满",
+    "south": "南",
+    "start": "开始",
+    "submit": "确认",
+    "tsumo": "自摸",
+    "west": "西",
+    "white": "白",
+    "yakuman": {
+      "1": "役满",
+      "2": "双倍役满",
+      "3": "三倍役满",
+      "4": "四倍役满",
+      "5": "五倍役满",
+      "6": "六倍役满",
+      "over": "{{value}} 倍役满"
+    }
+  },
+  "compass": {
+    "abort": "途中流局",
+    "calculateHand": "计算手牌",
+    "chombo": "犯规",
+    "dealerRepeat": "庄家连庄",
+    "dealtinPlayer": "放铳者",
+    "drawType": "流局类型",
+    "editScore": "修改点数",
+    "exhaust": "荒牌流局",
+    "gameIdDoesNotExist": "找不到对局 {{id}}。",
+    "handleDraws": "处理流局",
+    "otherActions": "其他操作",
+    "pao": "包牌",
+    "paysOutReverseMangan": "按<H>逆满贯</H>赔付。",
+    "playerInViolation": "犯规者",
+    "pointDistribution": "点数分配",
+    "readyPlayers": "听牌者",
+    "redoesTheRound": "本局从头重来。",
+    "repeatRound": "连庄",
+    "repeats": "{{repeats}} 本场",
+    "responsiblePlayer": "包牌者",
+    "riichi": "立直",
+    "riichiSticks": "立直棒（{{riichiSticks}}）",
+    "rotateSeats": "轮换座位",
+    "scoreRepeatSticks": "计入本场棒",
+    "scoreRiichiSticks": "计入立直棒",
+    "seatRotation": "座位轮换",
+    "transferPoints": "转移点数"
+  },
+  "home": {
+    "calculator": "算点器",
+    "fourwayCompass": "四向计分盘",
+    "help": {
+      "addRiichiSticks": "点击<H>立直</H>按钮即可放上立直棒。",
+      "createCompass": "点击<H>新建对局</H>，打开<H>计分盘</H>。",
+      "drawsAndRepeats": "点击<H>中央的风牌</H>，处理流局和连庄。",
+      "howToInput": "新手可以输入手牌，熟悉计分的玩家可以直接输入番数和符数。<br />点击<H>算点器右上角</H>即可切换输入方式。<br />在<H>优先输入番符</H>中设置默认方式。",
+      "manuallyEditRounds": "点击<H>齿轮按钮</H>，手动修改座位、局数和点棒。",
+      "manuallyEditScores": "点击<H>玩家的点数</H>即可手动修改。",
+      "placePhone": "把手机放在牌桌中央，开局吧！",
+      "transferScores": "点击<H>和牌者的自风牌</H>，用<H>算点器</H>结算点数。",
+      "useCalculator": "也可以单独使用<H>算点器</H>，无需新建对局。",
+      "useReference": "在<H>速查手册</H>中查阅牌张、役种和点数表。"
+    },
+    "initialScore": "起始点数",
+    "keepTrackOfYourGames": "轻松记录每一局",
+    "newGame": "新建对局",
+    "preferences": "偏好设置",
+    "preferHanAndFuInput": "优先输入番符",
+    "reference": "速查手册",
+    "riichiTracker": "立直麻将记分器",
+    "settings": "规则设置",
+    "yourSeatWind": "你的自风"
+  },
+  "reference": {
+    "bamboo": "索子",
+    "canBeRounded": "部分规则允许将 <H>3</H> 番 <H>60</H> 符和 <H>4</H> 番 <H>30</H> 符切上为<H>满贯</H>。",
+    "characters": "万子",
+    "circles": "筒子",
+    "closedOnly": "仅限门前清",
+    "dealer": "庄家",
+    "dealerRon": "庄家荣和",
+    "dealerTsumo": "庄家自摸",
+    "dragons": "三元牌",
+    "easy": "简单",
+    "formula": {
+      "baimanBasicPoints": "<H>8～10</H> 番为<H>倍满</H>，基本点为 4000 点。",
+      "calculateBasicPoints": "按公式 <Mono>符数×2<Sup>2+番数</Sup></Mono> 计算基本点。",
+      "common20": "多数副露和牌、门前清自摸以及平和荣和为 <H>30 符</H>。",
+      "common30": "多数门前清荣和及副露的对对和为 <H>40 符</H>。",
+      "common40": "平和自摸为 <H>20 符</H>。",
+      "commonFuValues": "常见符数举例",
+      "countFuValue": "按牌型计算符数，不足 10 符的部分按 10 符计。",
+      "countHanValue": "合计役种和宝牌的番数。",
+      "dealerRon": "庄家荣和时，放铳者支付基本点的 <H>6 倍</H>。",
+      "dealerTsumo": "庄家自摸时，其余各家分别支付基本点的 <H>2 倍</H>。",
+      "fu": {
+        "base": "底符为 <H>20</H> 符。",
+        "closedRon": "门前清荣和 <H>+10</H> 符。",
+        "ifNonSimple": "老头牌或字牌的符数 <H>×2</H>。",
+        "ifOpen": "明刻或明杠的符数 <H>÷2</H>。",
+        "openPinfu": "副露后合计仅有 20 符时，另计 <H>+2</H> 符。",
+        "perKan": "每组杠子 <H>+16</H> 符，按下列情况调整。",
+        "perTriplet": "每组刻子 <H>+4</H> 符，按下列情况调整。",
+        "sevenPairs": "七对子固定为 <H>25</H> 符，不进位。",
+        "singleWait": "单骑、嵌张或边张听牌 <H>+2</H> 符。",
+        "tsumo": "自摸 <H>+2</H> 符，平和自摸除外。部分规则下岭上开花的自摸符为 <H>0</H> 符。",
+        "yakuhaiPair": "役牌作雀头 <H>+2</H> 符。部分规则下，连风牌作雀头计 <H>+4</H> 符。"
+      },
+      "hanemanBasicPoints": "<H>6～7</H> 番为<H>跳满</H>，基本点为 3000 点。",
+      "ifBasicPointsAboveMangan": "不超过 <H>4</H> 番且基本点超过 2000 点时，按<H>满贯</H>计算，基本点为 2000 点。",
+      "ifKiriageMangan": "采用切上满贯时，基本点为 1920 点的手牌按 2000 点计。",
+      "ifManganSkip": "达到 <H>5</H> 番后无需计算符数，直接跳到第 8 步。",
+      "ifYakumanSkip": "若为<H>役满</H>，每一倍<H>役满</H>计 8000 基本点，直接跳到第 8 步。",
+      "manganBasicPoints": "<H>5</H> 番为<H>满贯</H>，基本点为 2000 点。",
+      "nonDealerRon": "子家荣和时，放铳者支付基本点的 <H>4 倍</H>。",
+      "nonDealerTsumo": "子家自摸时，其他子家各支付基本点的 <H>1 倍</H>，庄家支付 <H>2 倍</H>。",
+      "sanbaimanBasicPoints": "<H>11～12</H> 番为<H>三倍满</H>，基本点为 6000 点。",
+      "theGeneralFormula": "一般计分方法如下。",
+      "transferOnWin": "和牌后按基本点计算各家支付的点数，各自向上取整到百位。",
+      "yakumanBasicPoints": "<H>13 番及以上</H>为<H>役满</H>，基本点为 8000 点。"
+    },
+    "gameMode": {
+      "$": "对局模式",
+      "fourPlayer": "四人",
+      "threePlayer": "三人"
+    },
+    "hideYakuman": "隐藏役满",
+    "legend": "图例",
+    "local": "地方役",
+    "minusIfOpen": "副露减 1 番",
+    "nonDealer": "子家",
+    "nonDealerRon": "子家荣和",
+    "nonDealerTsumo": "子家自摸",
+    "notYaku": "不计作役",
+    "onlyEasy": "只看简单役种",
+    "reference": "速查手册",
+    "scoringTable": "点数表",
+    "scoringTableSanma": "三人麻将通常沿用四人点数表。若采用北家点数平分规则，则由其余两家平分原本应由北家支付的点数。",
+    "showLocal": "显示地方役",
+    "tiles": "牌张",
+    "tsumoPoints": {
+      "$": "自摸点数",
+      "bisection": "北家点数平分",
+      "loss": "自摸损"
+    },
+    "winds": "风牌",
+    "winloss": "收支",
+    "yakuList": "役种一览"
+  },
+  "settings": {
+    "affectsTheCompass": "影响计分盘",
+    "afterKanFu": {
+      "$": "岭上开花自摸符",
+      "help": "岭上开花时，是否计入自摸的 <B><H>2</H> 符</B>。",
+      "twoFu": "2 符",
+      "zeroFu": "0 符"
+    },
+    "allGreensDragon": {
+      "$": "绿一色是否需要发",
+      "help": "绿一色是否必须包含发。",
+      "optional": "可无发",
+      "required": "必须有发"
+    },
+    "brightTiles": {
+      "$": "浅色牌面",
+      "help": "深色主题下是否使用浅色牌面。"
+    },
+    "common": {
+      "allow": "允许",
+      "disable": "停用",
+      "disallow": "不允许",
+      "enable": "启用",
+      "hide": "隐藏",
+      "show": "显示"
+    },
+    "copyFromCalculator": "从算点器复制",
+    "countedYakuman": {
+      "$": "累计役满",
+      "help": "达到 <H>13</H> 番时，按<B>役满</B>还是<B>三倍满</B>计算。",
+      "sanbaiman": "三倍满",
+      "yakuman": "役满"
+    },
+    "doubleWindFu": {
+      "$": "连风牌雀头符",
+      "fourFu": "4 符",
+      "help": "场风与自风相同时，该风牌作雀头计 <B><H>4</H> 符</B>还是 <B><H>2</H> 符</B>。",
+      "twoFu": "2 符"
+    },
+    "doubleYakuman": {
+      "$": "双倍役满",
+      "help": "是否将部分特殊役种计作<H>双倍役满</H>。<br />适用的役种如下。"
+    },
+    "gameMode": {
+      "$": "对局模式",
+      "fourPlayer": "四人",
+      "help": "选择对局人数。<br /><B>三人麻将</B>不能吃牌，去掉二万至八万，并可拔北。",
+      "threePlayer": "三人"
+    },
+    "language": {
+      "$": "语言",
+      "help": "选择界面的显示语言。"
+    },
+    "northTiles": {
+      "$": "北风牌",
+      "help": "在三人麻将中，北风牌可以用来<B>拔北</B>，也可作为所有玩家的<B>役牌</B>，不受场风和自风限制。选择<B>拔北</B>后会显示拔北计数器。",
+      "kita": "拔北",
+      "yakuhai": "役牌"
+    },
+    "noYakuDora": {
+      "$": "无役时计算宝牌",
+      "help": "无役时是否仍计算宝牌。"
+    },
+    "noYakuFu": {
+      "$": "无役时计算符数",
+      "help": "无役时是否仍计算符数。此时番数为 <H>0</H>。"
+    },
+    "openAllSimples": {
+      "$": "食断",
+      "help": "副露后是否仍允许断幺九。"
+    },
+    "otherScoring": {
+      "$": "额外计分",
+      "help": "是否显示额外役种番数、宝牌和役满的计数器。<br />可用于计算额外的赤五、其他宝牌及尚未支持的地方役。"
+    },
+    "paoPayment": {
+      "$": "包牌结算",
+      "help": "是否允许按包牌规则分配点数。<br />当某位玩家的舍牌促成他人做成<H>役满</H>时，可适用此规则。<br />自摸时由包牌者全额支付。<br />荣和时由包牌者和放铳者各付一半。"
+    },
+    "redFives": {
+      "$": "赤五",
+      "disable": "无赤五",
+      "enable": "{{fives}} 张赤五",
+      "help": "在算点器中输入手牌时，可使用的赤五张数。"
+    },
+    "roundedMangan": {
+      "$": "切上满贯",
+      "help": "是否将 <H>4</H> 番 <H>30</H> 符或 <H>3</H> 番 <H>60</H> 符切上为<H>满贯</H>。<br />不切上时，子家自摸为 2000/3900 点、荣和为 7700 点，庄家自摸每家付 3900 点、荣和为 11600 点。",
+      "noRounding": "不切上",
+      "rounded": "切上"
+    },
+    "showTileNames": {
+      "$": "显示牌名",
+      "help": "是否在牌面一角显示牌名缩写。"
+    },
+    "theme": {
+      "$": "主题",
+      "help": "选择界面配色。再次点击已选主题即可恢复跟随系统。"
+    },
+    "toggleAll": "全部切换",
+    "toggleLocalYaku": "切换地方役",
+    "toggleYaku": {
+      "$": "役种开关",
+      "help": "选择算点器中可用的役种。<br /><B>可选役种</B>是常见的役种，默认开启，可按需关闭。<br /><B>地方役</B>较为少见，默认关闭。",
+      "local": "地方役（+{{length}}）",
+      "optional": "可选役种（-{{length}}）"
+    },
+    "tsumoPoints": {
+      "$": "自摸点数",
+      "bisection": "北家点数平分",
+      "help": "选择三人麻将自摸时的点数分配方式。<br />选择<B>自摸损</B>时，各家照四人麻将的标准支付，和牌者少收北家应付的点数。选择<B>北家点数平分</B>时，另两家平分北家应付的点数，因此各自需要多付一些。",
+      "loss": "自摸损"
+    },
+    "yakumanStacking": {
+      "$": "役满叠加",
+      "help": "是否允许多个<H>役满</H>叠加，或仅按一倍<H>役满</H>计算。<br />关闭后，<H>双倍役满</H>也会停用。"
+    }
+  },
+  "yaku": {
+    "akadora": {
+      "$": "赤宝牌",
+      "help": ""
+    },
+    "bakazeEast": {
+      "$": "场风牌（东）",
+      "help": ""
+    },
+    "bakazeNorth": {
+      "$": "场风牌（北）",
+      "help": ""
+    },
+    "bakazeSouth": {
+      "$": "场风牌（南）",
+      "help": ""
+    },
+    "bakazeWest": {
+      "$": "场风牌（西）",
+      "help": ""
+    },
+    "benikujaku": {
+      "$": "红孔雀",
+      "help": "只使用带红色的索子（一、五、七、九索）和中，可不含中。"
+    },
+    "chankan": {
+      "$": "抢杠",
+      "help": "他家将碰出的刻子加杠时，荣和其加杠的那张牌。"
+    },
+    "chiihou": {
+      "$": "地和",
+      "help": "子家在第一次摸牌时自摸，此前不能有人鸣牌。"
+    },
+    "chiitoitsu": {
+      "$": "七对子",
+      "help": "由七组对子组成，无须满足通常的四组面子加一对雀头的牌型。"
+    },
+    "chiniisou": {
+      "$": "清一色",
+      "help": "全部由同一种花色的数牌组成。"
+    },
+    "chinroutou": {
+      "$": "清老头",
+      "help": "只使用数牌中的一和九。"
+    },
+    "chun": {
+      "$": "中",
+      "help": ""
+    },
+    "chuurenpoutou": {
+      "$": "九莲宝灯",
+      "help": "同一花色的 <B>1112345678999</B> 加上该花色的任意一张数牌。"
+    },
+    "daichiishin": {
+      "$": "大七星",
+      "help": "由七种字牌各一对组成的七对子，不与字一色叠加。"
+    },
+    "daichikurin": {
+      "$": "大竹林",
+      "help": "由二索至八索各一对组成的七对子。"
+    },
+    "daisangen": {
+      "$": "大三元",
+      "help": "白、发、中各有一组刻子或杠子。"
+    },
+    "daisharin": {
+      "$": "大车轮",
+      "help": "由二筒至八筒各一对组成的七对子。"
+    },
+    "daisuurin": {
+      "$": "大数邻",
+      "help": "由二万至八万各一对组成的七对子。"
+    },
+    "daisuushii": {
+      "$": "大四喜",
+      "help": "东、南、西、北各有一组刻子或杠子。"
+    },
+    "dora": {
+      "$": "宝牌",
+      "help": ""
+    },
+    "doubleriichi": {
+      "$": "两立直",
+      "help": "第一巡听牌并支付 1000 点宣告立直，此前不能有人鸣牌。立直后不能改变手牌，除和牌外，摸到的牌须打出。"
+    },
+    "haiteiraoyue": {
+      "$": "海底摸月",
+      "help": "摸到牌山最后一张牌时自摸。"
+    },
+    "haku": {
+      "$": "白",
+      "help": ""
+    },
+    "hatsu": {
+      "$": "发",
+      "help": ""
+    },
+    "honchantaiyaochuu": {
+      "$": "混全带幺九",
+      "help": "每组面子和雀头中都含有一、九或字牌。"
+    },
+    "honiisou": {
+      "$": "混一色",
+      "help": "由一种花色的数牌和字牌组成。"
+    },
+    "honroutou": {
+      "$": "混老头",
+      "help": "全部由一、九和字牌组成。"
+    },
+    "houteiraoyui": {
+      "$": "河底捞鱼",
+      "help": "荣和本局最后一张舍牌。"
+    },
+    "hyakumangoku": {
+      "$": "百万石",
+      "help": "由万子组成的清一色，所有牌的数字相加至少为 100。"
+    },
+    "iipeikou": {
+      "$": "一杯口",
+      "help": "有两组完全相同的顺子。"
+    },
+    "ikkitsuukan": {
+      "$": "一气通贯",
+      "help": "同一花色中同时有 <B>123</B>、<B>456</B>、<B>789</B> 三组顺子。"
+    },
+    "ippatsu": {
+      "$": "一发",
+      "help": "宣告立直后，在自己下一次打牌前和牌，加 <H>1</H> 番。期间有人鸣牌则失效。"
+    },
+    "isshokusanjun": {
+      "$": "一色三同顺",
+      "help": "有三组花色和数字都相同的顺子。"
+    },
+    "jikazeEast": {
+      "$": "自风牌（东）",
+      "help": ""
+    },
+    "jikazeNorth": {
+      "$": "自风牌（北）",
+      "help": ""
+    },
+    "jikazeSouth": {
+      "$": "自风牌（南）",
+      "help": ""
+    },
+    "jikazeWest": {
+      "$": "自风牌（西）",
+      "help": ""
+    },
+    "junchantaiyaochuu": {
+      "$": "纯全带幺九",
+      "help": "每组面子和雀头中都含有一或九。"
+    },
+    "junseichuurenpoutou": {
+      "$": "纯正九莲宝灯",
+      "help": "九莲宝灯的九面听。听牌时手牌恰好是同一花色的 <B>1112345678999</B>。"
+    },
+    "kita": {
+      "$": "拔北",
+      "help": ""
+    },
+    "kokuiisou": {
+      "$": "黑一色",
+      "help": "只使用黑色筒子（二、四、八筒）和风牌，可不含风牌。"
+    },
+    "kokushimusou": {
+      "$": "国士无双",
+      "help": "十三种幺九牌各一张，再加其中任意一张。部分规则允许抢暗杠和牌。"
+    },
+    "kokushimusoujuusanmenmachi": {
+      "$": "国士无双十三面",
+      "help": "国士无双的十三面听。听牌时十三种幺九牌各有一张。"
+    },
+    "menzenchintsumohou": {
+      "$": "门前清自摸和",
+      "help": "在门前清的状态下自摸和牌。"
+    },
+    "otakazeNorth": {
+      "$": "客风牌（北）",
+      "help": ""
+    },
+    "other": {
+      "dora": {
+        "$": "宝牌",
+        "help": "开局时翻开一张宝牌指示牌，其下一张牌为宝牌。每开一次杠，多翻一张指示牌。立直和牌后，再翻开指示牌下面的里宝牌指示牌。<br />赤五也是宝牌。手牌中每张宝牌计 <H>1</H> 番。<br />风牌顺序为东 → 南 → 西 → 北 → 东。<br />三元牌顺序为白 → 发 → 中 → 白。"
+      },
+      "kazehai": {
+        "$": "役牌（风牌）",
+        "help": "场风牌或自风牌组成的刻子或杠子，每组计 <H>1</H> 番。若场风与自风相同，则该组计 <H>2</H> 番。"
+      },
+      "kita": {
+        "$": "拔北",
+        "help": "三人麻将中，拔出的北风牌计作宝牌。部分规则改为将北风牌视作所有玩家的役牌。"
+      },
+      "nagashimangan": {
+        "$": "流局满贯",
+        "help": "荒牌流局时，若自己的舍牌全为幺九牌，且没有一张被他家鸣走，即可获得<H>满贯</H>。依规则可按<H>满贯</H>或 <H>5</H> 番等方式结算。"
+      },
+      "sangenpai": {
+        "$": "役牌（三元牌）",
+        "help": "白、发、中任意一种组成的刻子或杠子，每组计 <H>1</H> 番。"
+      }
+    },
+    "otherDora": {
+      "$": "其他宝牌",
+      "help": ""
+    },
+    "otherYaku": {
+      "$": "其他役种",
+      "help": ""
+    },
+    "otherYakuman": {
+      "$": "其他役满",
+      "help": ""
+    },
+    "pinfu": {
+      "$": "平和",
+      "help": "牌型本身加 <H>0</H> 符。四组面子都是顺子，雀头不是役牌（三元牌、场风牌、自风牌），且为两面听。"
+    },
+    "renhou": {
+      "$": "人和",
+      "help": "在自己第一次摸牌前荣和，此前不能有人鸣牌。"
+    },
+    "riichi": {
+      "$": "立直",
+      "help": "门前清听牌后，支付 1000 点宣告立直。之后不能改变手牌，除和牌外，摸到的牌须打出。"
+    },
+    "rinshankaihou": {
+      "$": "岭上开花",
+      "help": "开杠后摸岭上牌自摸。三人麻将中，拔北后补牌自摸也算。"
+    },
+    "ryanpeikou": {
+      "$": "二杯口",
+      "help": "有两组一杯口，即四组顺子两两相同。不与七对子复合。"
+    },
+    "ryuuiisou": {
+      "$": "绿一色",
+      "help": "只使用绿色索子（二、三、四、六、八索）和发。部分规则要求必须有发。"
+    },
+    "sanankou": {
+      "$": "三暗刻",
+      "help": "有三组暗刻或暗杠。碰、明杠或荣和成的刻子不算暗刻，其余面子可以副露。"
+    },
+    "sankantsu": {
+      "$": "三杠子",
+      "help": "有三组杠子。"
+    },
+    "sanrenkou": {
+      "$": "三连刻",
+      "help": "同一种花色中，有三组数字连续的刻子。"
+    },
+    "sanshokudoujun": {
+      "$": "三色同顺",
+      "help": "万、筒、索三种花色各有一组数字相同的顺子。"
+    },
+    "sanshokudoukou": {
+      "$": "三色同刻",
+      "help": "万、筒、索三种花色各有一组数字相同的刻子。"
+    },
+    "shiiaruraotai": {
+      "$": "十二落抬",
+      "help": "四组面子全部副露，不含暗杠，最后单骑听雀头。自摸或荣和均可。"
+    },
+    "shousangen": {
+      "$": "小三元",
+      "help": "三元牌中两种组成刻子或杠子，另一种作雀头。两组役牌的 <H>2</H> 番另计。"
+    },
+    "shousuushii": {
+      "$": "小四喜",
+      "help": "四种风牌中三种组成刻子或杠子，另一种作雀头。"
+    },
+    "suuankan": {
+      "$": "四杠子",
+      "help": "有四组杠子。"
+    },
+    "suuankou": {
+      "$": "四暗刻",
+      "help": "有四组暗刻或暗杠。碰、明杠或荣和组成的刻子不算暗刻。"
+    },
+    "suuankoutankimachi": {
+      "$": "四暗刻单骑",
+      "help": "已完成四组暗刻或暗杠，单骑听雀头，荣和也可成立。"
+    },
+    "tanyaochuu": {
+      "$": "断幺九",
+      "help": "只使用二至八的数牌。部分规则要求门前清。"
+    },
+    "tenhou": {
+      "$": "天和",
+      "help": "庄家起手即自摸和牌，此前不能有人鸣牌。"
+    },
+    "toitoihou": {
+      "$": "对对和",
+      "help": "四组面子都是刻子或杠子。"
+    },
+    "tsuuiisou": {
+      "$": "字一色",
+      "help": "全部由字牌组成。"
+    },
+    "uradora": {
+      "$": "里宝牌",
+      "help": ""
+    },
+    "uumensai": {
+      "$": "五门齐",
+      "help": "万子、筒子、索子、风牌、三元牌五类牌各至少有一张。"
+    }
+  }
+}
